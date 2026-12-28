@@ -1,0 +1,15 @@
+{
+  "name": "office-market",
+  "description": "Claude Office 아이템을 만드는 스킬",
+  "owner": {
+    "name": "Claude Office"
+  },
+  "plugins": [
+    {
+      "name": "office-item",
+      "description": "Claude Office 에 더할 오브제, 기능, 테마를 만드는 스킬",
+      "source": "./plugins/office-item",
+      "category": "productivity"
+    }
+  ]
+}

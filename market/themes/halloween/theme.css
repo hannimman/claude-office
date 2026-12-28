@@ -1,0 +1,8 @@
+/* halloween 테마: 터미널·아래 칸 배경 (사무실 index.html 의 :is(#termBox, .board)[data-skin] 규칙이 이 변수들을 쓴다) */
+[data-skin="halloween"] { /* 거미줄 · 호박 · 묘비 · 떠오르는 불씨 */
+  --art:
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='90' height='90'><g stroke='%23625678' fill='none'><path d='M90 0L15 8M90 0L35 45M90 0L65 75M90 0L88 85'/><path d='M65 3L72 15L82 25L89 28M40 5L53 30L73 50L89 57M15 8L35 45L65 75L88 85'/></g></svg>") 100% 0 / 90px 90px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='64'><path fill='%23342646' d='M0 52Q60 44 120 50T240 48V64H0Z'/><ellipse cx='44' cy='50' rx='9' ry='7' fill='%238a4a1a'/><ellipse cx='44' cy='50' rx='3' ry='7' fill='%23a05a22'/><rect x='43' y='40' width='2' height='4' fill='%23466034'/><path fill='%23ffb040' d='M39 48l2-2 2 2zM45 48l2-2 2 2zM40 52h8l-2 2h-4z'/><path fill='%23443a5a' d='M150 54v-14a7 7 0 0 1 14 0v14z'/><path fill='%235a4e72' d='M156 42h2v8h-2zM153 45h8v2h-8z'/></svg>") 0 100% / 240px 64px repeat-x;
+  --tbg: linear-gradient(#17111f, #1e1428);
+  --ps: 1.5px 1.5px; --ps2: 2px 2px; --pst: rgb(255 150 60), transparent; --pa: rise 50s linear infinite;
+}

@@ -1,0 +1,8 @@
+/* spring 테마: 터미널·아래 칸 배경 (사무실 index.html 의 :is(#termBox, .board)[data-skin] 규칙이 이 변수들을 쓴다) */
+[data-skin="spring"] { /* 벚꽃 가지 · 흩날리는 꽃잎 */
+  --art:
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='70'><g transform='translate(200 0) scale(-1 1)'><path d='M0 14Q50 10 90 22T170 30M60 16q10 10 30 12M120 26q-6 12 4 22' stroke='%23604050' stroke-width='3' fill='none'/><g fill='%23b0607e'><circle cx='40' cy='12' r='4'/><circle cx='70' cy='17' r='3'/><circle cx='92' cy='22' r='4'/><circle cx='88' cy='29' r='3'/><circle cx='130' cy='28' r='4'/><circle cx='150' cy='30' r='3'/><circle cx='168' cy='31' r='4'/><circle cx='124' cy='46' r='3'/></g><g fill='%23e090aa'><circle cx='40' cy='12' r='1.5'/><circle cx='92' cy='22' r='1.5'/><circle cx='130' cy='28' r='1.5'/><circle cx='168' cy='31' r='1.5'/></g></g></svg>") 100% 0 / 200px 70px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='64'><path fill='%233c2a42' d='M0 52Q60 44 120 50T240 48V64H0Z'/></svg>") 0 100% / 240px 64px repeat-x;
+  --tbg: linear-gradient(#1a1520, #211827);
+  --ps: 3px 2px; --ps2: 3.5px 2.5px; --pst: rgb(255 175 205), transparent; --pa: drift 45s linear infinite;
+}

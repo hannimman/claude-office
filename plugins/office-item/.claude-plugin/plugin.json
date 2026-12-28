@@ -1,0 +1,6 @@
+{
+  "name": "office-item",
+  "version": "0.2.3",
+  "description": "Claude Office(픽셀 사무실)에 더할 오브제, 기능, 테마를 만드는 스킬",
+  "author": { "name": "Claude Office" }
+}

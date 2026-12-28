@@ -1,0 +1,10 @@
+/* xmas 테마: 터미널·아래 칸 배경 (사무실 index.html 의 :is(#termBox, .board)[data-skin] 규칙이 이 변수들을 쓴다) */
+[data-skin="xmas"] { /* 꼬마전구 · 눈 언덕과 소나무 · 내리는 눈 */
+  --art:
+    radial-gradient(circle, rgb(255 110 110 / .7) 0 2px, transparent 3px) 8px 2px / 60px 10px repeat-x,
+    radial-gradient(circle, rgb(120 220 140 / .65) 0 2px, transparent 3px) 28px 5px / 60px 10px repeat-x,
+    radial-gradient(circle, rgb(255 210 110 / .7) 0 2px, transparent 3px) 48px 2px / 60px 10px repeat-x,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='64'><path fill='%23303a56' d='M0 50Q60 40 120 48T240 46V64H0Z'/><path fill='%23245236' d='M30 16l7 10h-3l7 10h-4l7 10H16l7-10h-4l7-10h-3z'/><path fill='%231f462e' d='M176 28l5 7h-2l5 7h-3l5 8h-20l5-8h-3l5-7h-2z'/><circle cx='30' cy='14' r='2' fill='%23d0aa40'/><g fill='%23c84848'><circle cx='26' cy='30' r='1'/><circle cx='34' cy='40' r='1'/></g></svg>") 0 100% / 240px 64px repeat-x;
+  --tbg: linear-gradient(#14131f, #1a1a2e);
+  --ps: 1.5px 1.5px; --ps2: 2px 2px; --pst: #fff, transparent; --pa: fall 40s linear infinite;
+}

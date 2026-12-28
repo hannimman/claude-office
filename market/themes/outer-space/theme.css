@@ -1,0 +1,8 @@
+/* 우주공간 테마: 오른쪽 위 토성, 아래 달 지평선과 로켓, 깜빡이는 별 */
+[data-skin="outer-space"] {
+  --art:
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='70'><circle cx='62' cy='32' r='16' fill='%23584a5c'/><path d='M47 27h30M46 33h32M48 39h28' stroke='%236a5866' stroke-width='3'/><ellipse cx='62' cy='32' rx='32' ry='7' fill='none' stroke='%23584a86' stroke-width='3' transform='rotate(-14 62 32)'/><path d='M46 27a16 16 0 0 1 32 -1L46 33z' fill='%23584a5c'/></svg>") 100% 0 / 110px 70px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='64'><path fill='%232b2e4c' d='M0 50Q80 38 160 48T320 50V64H0Z'/><ellipse cx='110' cy='53' rx='14' ry='3' fill='%23222542'/><ellipse cx='250' cy='55' rx='18' ry='3' fill='%23222542'/><path fill='%236a7094' d='M44 44V24q6 -12 12 0v20z'/><path fill='%23914858' d='M44 34l-6 10h6zM56 34l6 10h-6zM45.500 21q4.500 -9 9 0z'/><circle cx='50' cy='29' r='3' fill='%2347889e'/></svg>") 0 100% / 320px 64px repeat-x;
+  --tbg: linear-gradient(#0b0c1e, #15173a);
+  --ps: 1.5px 1.5px; --ps2: 2px 2px; --pst: rgb(207 230 255), transparent; --pa: twinkle 45s linear infinite;
+}

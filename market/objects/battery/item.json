@@ -1,0 +1,7 @@
+{
+  "name": "배터리",
+  "icon": "🔋",
+  "desc": "바닥에 세워 둔 큰 배터리입니다. 칸이 하나씩 꺼집니다.",
+  "author": "Claude Office",
+  "version": "1.0.0"
+}

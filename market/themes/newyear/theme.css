@@ -1,0 +1,8 @@
+/* newyear 테마: 터미널·아래 칸 배경 (사무실 index.html 의 :is(#termBox, .board)[data-skin] 규칙이 이 변수들을 쓴다) */
+[data-skin="newyear"] { /* 색동 띠 · 방패연 · 반짝이는 금빛 */
+  --art:
+    repeating-linear-gradient(90deg, rgb(232 48 74 / .6) 0 24px, rgb(255 210 63 / .6) 24px 48px, rgb(60 180 76 / .6) 48px 72px, rgb(43 111 214 / .6) 72px 96px, rgb(255 122 176 / .6) 96px 120px) 0 0 / 100% 4px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='64'><path fill='%232a3052' d='M0 54Q60 46 120 52T240 50V64H0Z'/><path d='M46 23q8 12 -2 28M174 30q6 8 -2 18' stroke='%23585878' fill='none'/><path fill-rule='evenodd' fill='%237a5a96' d='M40 8h12v15H40zM43.5 15.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0z'/><path fill-rule='evenodd' fill='%236a5a92' d='M170 20h8v10h-8zM172.4 25a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0z'/><path fill='%23c0464a' d='M44 23h4l-2 3z'/></svg>") 0 100% / 240px 64px repeat-x;
+  --tbg: linear-gradient(#15152a, #1a1a30);
+  --ps: 1.5px 1.5px; --ps2: 2px 2px; --pst: rgb(255 215 120), transparent; --pa: twinkle 4s ease-in-out infinite;
+}

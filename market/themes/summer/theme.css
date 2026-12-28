@@ -1,0 +1,7 @@
+/* summer 테마: 터미널·아래 칸 배경 (사무실 index.html 의 :is(#termBox, .board)[data-skin] 규칙이 이 변수들을 쓴다) */
+[data-skin="summer"] { /* 물결 · 야자수 · 떠오르는 물방울 */
+  --art:
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='64'><path d='M196 64Q192 40 200 22' stroke='%235a4630' stroke-width='3' fill='none'/><g fill='%232e6a44'><path d='M200 22q-16-4-24 6q12-6 24-6z'/><path d='M200 22q16-6 26 4q-12-4-26-4z'/><path d='M200 22q-6-12-18-14q12 4 18 14z'/><path d='M200 22q8-12 20-12q-12 2-20 12z'/></g><path fill='%231c4e72' d='M0 52q15-6 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V64H0z'/><path fill='%23164260' d='M0 58q15-5 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V64H0z'/></svg>") 0 100% / 240px 64px repeat-x;
+  --tbg: linear-gradient(#0f1822, #0f2230);
+  --ps: 3px 3px; --ps2: 4px 4px; --pst: transparent 45%, rgb(150 220 255) 65%, transparent 85%; --pa: rise 40s linear infinite;
+}
